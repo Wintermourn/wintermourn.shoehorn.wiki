@@ -19,7 +19,7 @@ If you can't or don't want to use the name `.shoehorn` (for example, if your sys
 
 ## 3. Enter required information
 
-A shoehorn pack info file **must** include a short set of fields in order to be loaded. You can view an example of this [here](https://github.com/Wintermourn/wintermourn.shoehorn/blob/main/Shoehorns/minimum_viable_pack/.shoehorn).
+A shoehorn pack info file **must** include a short set of fields in order to be loaded. You can view an example of this [here](https://github.com/Wintermourn/wintermourn.shoehorn/blob/main/_Examples/Shoehorn%20Pack%20Info/minimum%20viable%20pack.shoehorn).
 
 - `shoehorn-version: number` : the first two version numbers of Shoehorn. Not currently used, but will likely be in the future in case of breaking changes. (as of writing, this should be `0.1`)
 - `name: string` : the "friendly" name of your pack. This is something players and others will see when your pack is loaded, so use something nice.
