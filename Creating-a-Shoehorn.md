@@ -17,7 +17,7 @@ If you can't or don't want to use the name `.shoehorn` (for example, if your sys
 
 ## 3. Enter required information
 
-A shoehorn pack info file **must** include a short set of fields in order to be loaded. You can view the current list of them [here](https://github.com/Wintermourn/wintermourn.shoehorn/blob/main/Shoehorns/minimum_viable_pack/.shoehorn).
+A shoehorn pack info file **must** include a short set of fields in order to be loaded. You can view an example of this [here](https://github.com/Wintermourn/wintermourn.shoehorn/blob/main/Shoehorns/minimum_viable_pack/.shoehorn).
 
 - `shoehorn-version` : the first two version numbers of Shoehorn. Not currently used, but will likely be in the future in case of breaking changes. (as of writing, this should be `0.1`)
 - `name` : the "friendly" name of your pack. This is something players and others will see when your pack is loaded, so use something nice.
@@ -30,7 +30,7 @@ In addition to these fields, you can also include an array of authors using `aut
 ## 4A. Input Registration Data
 Only follow this step if you want to register things in the game.
 
-To register data with Shoehorn, your info file must include a `registration` table. This is split into a separate list for each available type. You can view more info [here](Available Types).
+To register data with Shoehorn, your info file must include a `registration` table. This is split into a separate list for each available type. You can view more info [[here|Available Types]].
 
 Each available type has a few shared fields that they use:
 - `preferred-id` : The ID that you want for that entry. Note that this can be changed depending on the replacement mode below.
