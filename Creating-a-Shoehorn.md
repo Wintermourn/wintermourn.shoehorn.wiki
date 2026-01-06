@@ -52,4 +52,4 @@ Only follow this step if you want to patch quests and zones.
 
 # Optional Fields
 There are some optional fields that you may want to fill out in your info file if you want to create more advanced systems:
-- `id-namespace: string?` : The namespace for your pack, used in [[ID resolution|
+- `id-namespace: string?` : The namespace for your pack, used in [[ID resolution|ID Fallbacks]].
