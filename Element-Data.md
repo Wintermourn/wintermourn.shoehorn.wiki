@@ -5,8 +5,8 @@ This is a custom format for dynamically registering elements into the game.
   - `default: string` : The default name of the element.
   - `localizations: {[string]: string}` : Localized names of the element. Keys should be locale names, as seen in PMDO-native data files.
 - `relations: object` : Controls relations with other elements in attacking and defending strength.
-  - `strength-against: {[string]: string|integer}` : How effective this element is in attacking another element. This follows the standard format with [extensions listed below](#attacking-strength-against).
-  - `resistance-against: {[string]: string|integer}` : How effective this element is in resisting against another element. This follows the standard format (note that this is defining another element's strength against this one) with [extensions listed below](#defending-resistance-against).
+  - `strength-against: {[string]: string|integer}` : How effective this element is in attacking another element. This follows the standard format with [extensions listed below](#attacking-strength-against). Anything not defined here will default to `4` (default strength).
+  - `resistance-against: {[string]: string|integer}` : How effective this element is in resisting against another element. This follows the standard format (note that this is defining another element's strength against this one) with [extensions listed below](#defending-resistance-against). Anything not defined here will default to `4` (default resistance).
 
 # Effectivity Aliases
 If you aren't familiar with the numbering system that PMDO uses for type effectivity, you can use these alternative strings instead:
