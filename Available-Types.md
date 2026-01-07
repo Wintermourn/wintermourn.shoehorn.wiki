@@ -13,6 +13,8 @@ Registers `Monsters` in PMDO, automatically handling sprites and IndexNums.
 # Element
 Registers `Elements` in PMDO, handling matchups and types for monsters and skills.
 
+Note: Elements will not have icons when registered (using a word joiner space), as a method to modify the font file is not yet known/implemented.
+
 ## Required Fields
 - `file: string` : Path to a custom [[Element Data]] `.json` file.
 
